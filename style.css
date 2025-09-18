@@ -1,0 +1,92 @@
+body {
+  font-family: 'Noto Nastaliq Urdu', serif;
+  background: #111;
+  color: #fff;
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  color: gold;
+  margin-bottom: 25px;
+  font-size: 28px;
+}
+
+/* ٹارگٹ لفظ */
+.target-box {
+  font-size: 42px;
+  padding: 25px;
+  border-radius: 12px;
+  background: #004d40;
+  display: inline-block;
+  margin-bottom: 30px;
+  width: 90%;
+  max-width: 400px;
+}
+
+/* آپشنز */
+#words-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  justify-items: center;
+  margin: 0 auto 20px auto;
+  width: 100%;
+  max-width: 450px;
+}
+
+.word-btn {
+  font-size: 26px;
+  padding: 20px;
+  width: 100%;
+  border: none;
+  border-radius: 10px;
+  background: #222;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.word-btn:hover {
+  background: #444;
+}
+
+/* نتیجہ */
+#result {
+  font-size: 24px;
+  margin-top: 15px;
+}
+
+/* کنٹرول بٹن */
+.controls {
+  margin-top: 20px;
+}
+
+button.control-btn {
+  font-size: 20px;
+  padding: 12px 20px;
+  margin: 5px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: darkgoldenrod;
+  color: white;
+}
+
+button.control-btn:hover {
+  background: goldenrod;
+}
+
+/* 📱 موبائل ریسپانسیو */
+@media (max-width: 600px) {
+  .target-box {
+    font-size: 32px;
+    padding: 20px;
+  }
+
+  .word-btn {
+    font-size: 22px;
+    padding: 18px;
+  }
+}
